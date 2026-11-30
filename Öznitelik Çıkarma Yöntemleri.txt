@@ -1,0 +1,8 @@
+Öznitelik Çıkarma Yöntemleri
+- FAST: Köşe noktalarını hızlı bulur. Gürültüden etkilenir ve eşleştirme için ek bir tanımlayıcı gerekir.
+- BRIEF: Az yer kaplar ve hızlı eşleştirme yapar. Görüntü döndüğünde başarısı düşebilir.
+- ORB: FAST ve BRIEF’i birleştirir. Hızlıdır ve dönmeye dayanıklıdır ama görüntünün boyutu çok değişirse eşleştirme zorlaşabilir.
+- HOG: Kenar yönlerini kullanarak nesnenin şeklini iyi gösterir. Nesne çok döndüğünde başarısı düşebilir.
+- SIFT: Görüntü dönse veya boyutu değişse de eşleştirme yapabilir. ORB’ye göre daha yavaştır.
+- LBP: Dokuları ayırt etmek için kullanılır ve hesaplaması kolaydır. Gürültüden etkilenebilir.
+- Renk Histogramı: Görüntüde hangi renklerin ne kadar bulunduğunu gösterir. Renklerin nerede olduğunu göstermez ve ışık değişiminden etkilenebilir.
